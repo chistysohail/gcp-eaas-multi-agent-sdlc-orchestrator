@@ -1,3 +1,5 @@
+<img width="1344" height="756" alt="gcp project 133" src="https://github.com/user-attachments/assets/b8fab412-b316-4bf3-8c29-8888305a8712" />
+
 # GCP EaaS Multi-Agent SDLC Orchestrator
 
 ## Plain-English Overview
