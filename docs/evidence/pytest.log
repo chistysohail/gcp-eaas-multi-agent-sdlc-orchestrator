@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/db/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/db/projects/gcp-eaas-multi-agent-sdlc-orchestrator
+configfile: pyproject.toml
+testpaths: tests
+plugins: langsmith-0.16.9, anyio-4.16.0
+collecting ... collected 9 items
+
+tests/test_eaas_orchestrator.py::test_healthz_endpoint PASSED            [ 11%]
+tests/test_eaas_orchestrator.py::test_end_to_end_pod_execution_and_hmac_step_up_gate PASSED [ 22%]
+tests/test_eaas_orchestrator.py::test_java_code_and_junit_generation PASSED [ 33%]
+tests/test_eaas_orchestrator.py::test_security_gate_blocks_disallowed_tools_and_redacts_secrets PASSED [ 44%]
+tests/test_eaas_orchestrator.py::test_release_manager_refuses_bypass_without_approval PASSED [ 55%]
+tests/test_eaas_orchestrator.py::test_human_rejection_transitions_to_rejected PASSED [ 66%]
+tests/test_eaas_orchestrator.py::test_expired_or_skewed_timestamp_rejected PASSED [ 77%]
+tests/test_eaas_orchestrator.py::test_workflow_retry_and_exponential_backoff PASSED [ 88%]
+tests/test_eaas_orchestrator.py::test_opentelemetry_spans_and_metrics_capture PASSED [100%]
+
+============================== 9 passed in 1.05s ===============================
