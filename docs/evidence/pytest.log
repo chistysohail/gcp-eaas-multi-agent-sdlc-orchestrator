@@ -17,4 +17,4 @@ tests/test_eaas_orchestrator.py::test_expired_or_skewed_timestamp_rejected PASSE
 tests/test_eaas_orchestrator.py::test_workflow_retry_and_exponential_backoff PASSED [ 88%]
 tests/test_eaas_orchestrator.py::test_opentelemetry_spans_and_metrics_capture PASSED [100%]
 
-============================== 9 passed in 1.05s ===============================
+============================== 9 passed in 1.31s ===============================
